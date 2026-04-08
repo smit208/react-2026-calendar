@@ -1,0 +1,9 @@
+/*
+  App.css — intentionally empty.
+
+  All styles live in index.css (global theme + animations) and as
+  inline styles on components. I tried a separate CSS module approach
+  early on but it got messy with the dynamic inline states for things
+  like range highlighting, so I moved everything inline where the
+  logic lives. Keeping this file to avoid the import erroring out.
+*/
