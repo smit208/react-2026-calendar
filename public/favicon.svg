@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- outer calendar card — dark charcoal, slight radius -->
+  <rect x="2" y="5" width="28" height="25" rx="3" fill="#2a2520"/>
+
+  <!-- binding strip at top — slightly darker -->
+  <rect x="2" y="5" width="28" height="6" rx="3" fill="#1e1b18"/>
+  <!-- cover bottom corners of top strip's radius -->
+  <rect x="2" y="8" width="28" height="3" fill="#1e1b18"/>
+
+  <!-- binding ring holes — 4 small circles across the top strip -->
+  <circle cx="8"  cy="8" r="1.6" fill="#2a2520" stroke="#4a443e" stroke-width="0.7"/>
+  <circle cx="14" cy="8" r="1.6" fill="#2a2520" stroke="#4a443e" stroke-width="0.7"/>
+  <circle cx="20" cy="8" r="1.6" fill="#2a2520" stroke="#4a443e" stroke-width="0.7"/>
+  <circle cx="26" cy="8" r="1.6" fill="#2a2520" stroke="#4a443e" stroke-width="0.7"/>
+
+  <!-- month header bar — terracotta accent -->
+  <rect x="2" y="11" width="28" height="6" fill="#b05c2e"/>
+
+  <!-- "APR" text in the header — cream, tiny -->
+  <text
+    x="16" y="16.2"
+    font-family="Georgia, serif"
+    font-size="4.2"
+    font-weight="bold"
+    fill="#f5f0e8"
+    text-anchor="middle"
+    letter-spacing="0.8"
+  >APR</text>
+
+  <!-- calendar grid area — cream paper background -->
+  <rect x="4" y="18" width="24" height="10" rx="1" fill="#f5f0e8"/>
+
+  <!-- day dots — 3 rows × 7 cols, filled dots simulate dates -->
+  <!-- row 1 -->
+  <circle cx="7"  cy="21" r="0.9" fill="#d6d0c8"/>
+  <circle cx="10" cy="21" r="0.9" fill="#d6d0c8"/>
+  <circle cx="13" cy="21" r="0.9" fill="#d6d0c8"/>
+  <circle cx="16" cy="21" r="0.9" fill="#1c1917"/>
+  <circle cx="19" cy="21" r="0.9" fill="#d6d0c8"/>
+  <circle cx="22" cy="21" r="0.9" fill="#d6d0c8"/>
+  <circle cx="25" cy="21" r="0.9" fill="#d6d0c8"/>
+
+  <!-- row 2 — one highlighted as "today" in terracotta -->
+  <circle cx="7"  cy="24" r="0.9" fill="#d6d0c8"/>
+  <circle cx="10" cy="24" r="0.9" fill="#d6d0c8"/>
+  <circle cx="13" cy="24" r="0.9" fill="#b05c2e"/>
+  <circle cx="16" cy="24" r="0.9" fill="#d6d0c8"/>
+  <circle cx="19" cy="24" r="0.9" fill="#d6d0c8"/>
+  <circle cx="22" cy="24" r="0.9" fill="#d6d0c8"/>
+  <circle cx="25" cy="24" r="0.9" fill="#d6d0c8"/>
+
+  <!-- row 3 -->
+  <circle cx="7"  cy="27" r="0.9" fill="#d6d0c8"/>
+  <circle cx="10" cy="27" r="0.9" fill="#d6d0c8"/>
+  <circle cx="13" cy="27" r="0.9" fill="#d6d0c8"/>
+  <circle cx="16" cy="27" r="0.9" fill="#d6d0c8"/>
+  <circle cx="19" cy="27" r="0.9" fill="#d6d0c8"/>
+  <circle cx="22" cy="27" r="0.9" fill="#d6d0c8"/>
+  <circle cx="25" cy="27" r="0.9" fill="#d6d0c8"/>
+</svg>
